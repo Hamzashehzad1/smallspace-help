@@ -348,3 +348,20 @@ h3{font-size:1.28rem}
   .shop-block-in{padding:28px 22px}
   .pin-map td,.pin-map th{padding:10px 8px}
 }
+
+/* ---------- floating Amazon button (product pages) ----------
+   Red gradient = primary action. Desktop: floating pill,
+   bottom-right. Mobile: full-width sticky bottom bar, with
+   body padding so it never covers the footer. */
+.float-amazon{
+  position:fixed;right:24px;bottom:24px;z-index:90;
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--cta-gradient);color:#FFF3EC;font-weight:600;font-size:.95rem;
+  padding:15px 26px;border-radius:999px;border:1px solid rgba(255,243,236,.28);
+  box-shadow:var(--shadow);transition:transform .25s,filter .25s;
+}
+.float-amazon:hover{filter:brightness(1.12);transform:translateY(-2px)}
+@media(max-width:820px){
+  .float-amazon{left:14px;right:14px;bottom:14px;justify-content:center;padding:16px 20px;font-size:1rem}
+  body.has-float{padding-bottom:92px}
+}
